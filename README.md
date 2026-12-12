@@ -38,6 +38,9 @@
   <a href="https://github.com/lhs7?tab=repositories">
     <img src="https://img.shields.io/github/stars/lhs7?label=Stars&style=flat-square&color=22D3EE" alt="stars" />
   </a>
+  <a href="mailto:3165480756@qq.com">
+    <img src="https://img.shields.io/badge/QQ%20Mail-3165480756%40qq.com-12B7F5?style=flat-square&logo=tencentqq&logoColor=white" alt="email" />
+  </a>
 </div>
 
 ---
@@ -55,7 +58,7 @@
 - 📱 另一个项目：**LecturePal** —— Android 课堂助手（Kotlin）
 - 🌱 正在学习：HarmonyOS、NearLink 星闪、AI 应用
 - 💬 可以问我：C / Kotlin / 移动端开发
-- 📫 联系我：欢迎在仓库提 Issue 或 PR
+- 📫 联系我：3165480756@qq.com，或仓库 Issue / PR
 - ⚡ 小爱好：把想法变成能跑的东西
 
 </td>
@@ -67,7 +70,7 @@
 - 📱 Also shipping **LecturePal**, an Android lecture assistant (Kotlin)
 - 🌱 Learning HarmonyOS, NearLink and AI applications
 - 💬 Ask me about C / Kotlin / mobile development
-- 📫 Reach me via issues or PRs on my repos
+- 📫 Reach me at 3165480756@qq.com or via issues/PRs
 - ⚡ Fun fact: I love turning side ideas into working demos
 
 </td>
@@ -200,6 +203,7 @@
 <div align="center">
 
 <a href="https://github.com/lhs7"><img src="https://img.shields.io/badge/GitHub-lhs7-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
+<a href="mailto:3165480756@qq.com"><img src="https://img.shields.io/badge/QQ%20Mail-3165480756%40qq.com-12B7F5?style=for-the-badge&logo=tencentqq&logoColor=white" /></a>
 <a href="https://github.com/lhs7?tab=repositories"><img src="https://img.shields.io/badge/Repositories-7C3AED?style=for-the-badge&logo=github&logoColor=white" /></a>
 <a href="https://github.com/lhs7/hispark-dorm-sensing/issues"><img src="https://img.shields.io/badge/Issues-22D3EE?style=for-the-badge&logo=github&logoColor=white" /></a>
 
