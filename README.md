@@ -183,11 +183,7 @@
 
 ---
 
-<!-- ───────────── 贡献蛇形动画（可选） ─────────────
-  启用步骤见 SETUP.md：新建 .github/workflows/snake.yml 并运行一次，
-  然后取消下面注释即可。
--->
-<!--
+<!-- ───────────── 贡献蛇形动画 ───────────── -->
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/lhs7/lhs7/output/github-snake-dark.svg" />
@@ -195,7 +191,6 @@
     <img alt="github contribution snake" src="https://raw.githubusercontent.com/lhs7/lhs7/output/github-snake.svg" width="98%" />
   </picture>
 </div>
--->
 
 ---
 
