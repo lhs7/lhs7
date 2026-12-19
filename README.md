@@ -16,11 +16,11 @@
 <!-- ───────────── 打字机（双色） ───────────── -->
 <div align="center">
   <a href="https://github.com/lhs7">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&duration=2600&pause=700&color=FF2E97&center=true&vCenter=true&width=780&lines=Agent+Application+Engineer+%7C+%E6%B1%82%E8%81%8C%E4%B8%AD;LLM+%C2%B7+RAG+%C2%B7+MCP+%C2%B7+Multi-Agent" alt="Typing SVG 1" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=2600&pause=700&color=FF2E97&center=true&vCenter=true&width=960&lines=Agent+Application+Engineer+%7C+%E6%B1%82%E8%81%8C%E4%B8%AD;LLM+%C2%B7+RAG+%C2%B7+MCP+%C2%B7+Multi-Agent" alt="Typing SVG 1" />
   </a>
   <br />
   <a href="https://github.com/lhs7?tab=repositories">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&duration=2600&pause=700&color=00E5FF&center=true&vCenter=true&width=780&lines=Vibe+Coding+%E2%9C%A8+%E6%8A%8A%E6%83%B3%E6%B3%95%E5%81%9A%E6%88%90+App;Android+%C2%B7+HarmonyOS+%E5%8F%8C%E7%AB%AF%E4%BA%A4%E4%BB%98" alt="Typing SVG 2" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=2600&pause=700&color=00E5FF&center=true&vCenter=true&width=960&lines=Vibe+Coding+%E2%9C%A8+%E6%8A%8A%E6%83%B3%E6%B3%95%E5%81%9A%E6%88%90+App;Android+%C2%B7+HarmonyOS+%E5%8F%8C%E7%AB%AF%E4%BA%A4%E4%BB%98" alt="Typing SVG 2" />
   </a>
 </div>
 
@@ -264,13 +264,11 @@
 <div align="center">
 
 <img height="165" src="https://github-readme-stats.vercel.app/api?username=lhs7&show_icons=true&include_all_commits=true&hide_border=true&border_radius=16&bg_color=30,0d1117,2b1055&title_color=FF2E97&icon_color=00E5FF&text_color=c9d1d9&rank_icon=github" alt="GitHub Stats" />
-<img height="165" src="https://streak-stats.demolab.com?user=lhs7&hide_border=true&border_radius=16&background=30,0d1117,2b1055&ring=FF2E97&fire=FFB86C&currStreakLabel=00E5FF&sideLabels=00E5FF&dates=8b949e&date_format=Y.m.d" alt="GitHub Streak" />
+<img height="165" src="https://streak-stats.demolab.com?user=lhs7&hide_border=true&border_radius=16&background=30,0d1117,2b1055&ring=FF2E97&fire=FFB86C&currStreakLabel=00E5FF&sideLabels=00E5FF&currStreakNum=ffffff&sideNums=ffffff&dates=8b949e&date_format=Y.m.d" alt="GitHub Streak" />
 
 <br />
 
 <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lhs7&layout=compact&langs_count=6&hide_border=true&border_radius=16&bg_color=30,0d1117,2b1055&title_color=FF2E97&text_color=c9d1d9" alt="Top Languages" />
-<img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=lhs7&theme=radical" alt="Repos per Language" />
-<img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=lhs7&theme=radical" alt="Most Commit Language" />
 
 <br />
 
@@ -281,11 +279,6 @@
 <!-- ───────────── 3D 贡献图 ───────────── -->
 <div align="center">
   <img src="https://raw.githubusercontent.com/lhs7/lhs7/main/profile-3d-contrib/profile-rainbow.svg" alt="3D contribution graph" width="98%" />
-</div>
-
-<!-- ───────────── 热力图 ───────────── -->
-<div align="center">
-  <img src="https://ghchart.rshah.org/FF2E97/lhs7" alt="Contribution Heatmap" width="98%" />
 </div>
 
 <!-- ───────────── 贡献蛇形动画 ───────────── -->
