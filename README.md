@@ -87,10 +87,10 @@
 <div align="center">
 
 <a href="https://github.com/lhs7/hispark-dorm-sensing">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=lhs7&repo=hispark-dorm-sensing&hide_border=true&border_radius=16&bg_color=30,0d1117,2b1055&title_color=00E5FF&text_color=c9d1d9&icon_color=FF2E97" alt="hispark-dorm-sensing" />
+  <img align="center" src="https://github-readme-stats-ivory-omega.vercel.app/api/pin/?username=lhs7&repo=hispark-dorm-sensing&hide_border=true&border_radius=16&bg_color=30,0d1117,2b1055&title_color=00E5FF&text_color=c9d1d9&icon_color=FF2E97" alt="hispark-dorm-sensing" />
 </a>
 <a href="https://github.com/lhs7/LecturePal_android">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=lhs7&repo=LecturePal_android&hide_border=true&border_radius=16&bg_color=30,0d1117,2b1055&title_color=FF2E97&text_color=c9d1d9&icon_color=00E5FF" alt="LecturePal_android" />
+  <img align="center" src="https://github-readme-stats-ivory-omega.vercel.app/api/pin/?username=lhs7&repo=LecturePal_android&hide_border=true&border_radius=16&bg_color=30,0d1117,2b1055&title_color=FF2E97&text_color=c9d1d9&icon_color=00E5FF" alt="LecturePal_android" />
 </a>
 
 </div>
@@ -257,12 +257,12 @@
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=lhs7&show_icons=true&include_all_commits=true&hide_border=true&border_radius=16&bg_color=30,0d1117,2b1055&title_color=FF2E97&icon_color=00E5FF&text_color=c9d1d9&rank_icon=github" alt="GitHub Stats" />
+<img height="165" src="https://github-readme-stats-ivory-omega.vercel.app/api?username=lhs7&show_icons=true&include_all_commits=true&hide_border=true&border_radius=16&bg_color=30,0d1117,2b1055&title_color=FF2E97&icon_color=00E5FF&text_color=c9d1d9&rank_icon=github" alt="GitHub Stats" />
 <img height="165" src="https://streak-stats.demolab.com?user=lhs7&hide_border=true&border_radius=16&background=30,0d1117,2b1055&ring=FF2E97&fire=FFB86C&currStreakLabel=00E5FF&sideLabels=00E5FF&currStreakNum=ffffff&sideNums=ffffff&dates=8b949e&date_format=Y.m.d" alt="GitHub Streak" />
 
 <br />
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lhs7&layout=compact&langs_count=6&hide_border=true&border_radius=16&bg_color=30,0d1117,2b1055&title_color=FF2E97&text_color=c9d1d9" alt="Top Languages" />
+<img height="165" src="https://github-readme-stats-ivory-omega.vercel.app/api/top-langs/?username=lhs7&layout=compact&langs_count=6&hide_border=true&border_radius=16&bg_color=30,0d1117,2b1055&title_color=FF2E97&text_color=c9d1d9" alt="Top Languages" />
 
 <br />
 
