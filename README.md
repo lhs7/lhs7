@@ -3,20 +3,19 @@
   GitHub 个人主页 README · lhs7 · 霓虹动态版 · 中英双语
   ----------------------------------------------------------------
   仓库要求：仓库名必须为 lhs7，且为 Public，默认分支放本文件。
-  求职方向：Agent 应用开发工程师
   想改邮箱 / 项目 / 技术栈：搜索对应区块直接改。
   ════════════════════════════════════════════════════════════════
 -->
 
 <!-- ───────────── 顶部霓虹横幅 ───────────── -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF2E97,40:8B5CF6,75:00E5FF,100:00E676&height=200&section=header&text=lhs7&fontSize=68&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Agent%20Application%20Engineer&descAlignY=60&descSize=18" alt="header" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF2E97,40:8B5CF6,75:00E5FF,100:00E676&height=200&section=header&text=lhs7&fontSize=68&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Build%20with%20LLMs%20%C2%B7%20Ship%20with%20Vibe%20Coding&descAlignY=60&descSize=18" alt="header" />
 </div>
 
 <!-- ───────────── 打字机（双色） ───────────── -->
 <div align="center">
   <a href="https://github.com/lhs7">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=2600&pause=700&color=FF2E97&center=true&vCenter=true&width=960&lines=Agent+Application+Engineer+%7C+%E6%B1%82%E8%81%8C%E4%B8%AD;LLM+%C2%B7+RAG+%C2%B7+MCP+%C2%B7+Multi-Agent" alt="Typing SVG 1" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=2600&pause=700&color=FF2E97&center=true&vCenter=true&width=960&lines=LLM+%C2%B7+RAG+%C2%B7+MCP+%C2%B7+Multi-Agent;Building+apps+with+%E5%BC%80%E6%BA%90%E6%8A%80%E6%9C%AF" alt="Typing SVG 1" />
   </a>
   <br />
   <a href="https://github.com/lhs7?tab=repositories">
@@ -28,9 +27,6 @@
 
 <!-- ───────────── 徽章行 ───────────── -->
 <div align="center">
-  <a href="mailto:3165480756@qq.com">
-    <img src="https://img.shields.io/badge/Open%20to%20Work-Agent%20Application%20Engineer-00C853?style=for-the-badge&logo=target&logoColor=white" alt="open to work" />
-  </a>
   <a href="https://github.com/lhs7?tab=followers">
     <img src="https://img.shields.io/github/followers/lhs7?label=Followers&style=flat-square&color=FF2E97" alt="followers" />
   </a>
@@ -58,8 +54,7 @@
 
 **中文**
 
-- 🎯 求职意向：**Agent 应用开发工程师**
-- 🤖 关注方向：LLM 应用、RAG、工具调用 / MCP、多智能体编排
+- 🤖 专注：LLM 应用、RAG、工具调用 / MCP、多智能体编排
 - 📱 用 **Vibe Coding** 把想法快速变成 Android / HarmonyOS App
 - 🧠 擅长：Prompt 设计、上下文工程、Agent 流程编排
 - 🌱 正在补：Agent 评测、Memory 机制、可观测性
@@ -71,7 +66,6 @@
 
 **English**
 
-- 🎯 Seeking: **Agent Application Engineer**
 - 🤖 Focus: LLM apps, RAG, tool calling / MCP, multi-agent orchestration
 - 📱 Ship Android / HarmonyOS apps fast with **Vibe Coding**
 - 🧠 Good at prompt design, context engineering, agent workflows
@@ -87,8 +81,44 @@
   <img src="https://capsule-render.vercel.app/api?type=rect&color=0:00E5FF,50:8B5CF6,100:FF2E97&height=4" alt="divider" width="100%" />
 </div>
 
-<!-- ───────────── Agent 能力 ───────────── -->
-## 🤖 Agent 应用开发 · Agent Engineering
+<!-- ───────────── 我的项目 ───────────── -->
+## 🚀 我的项目 · My Projects
+
+<div align="center">
+
+<a href="https://github.com/lhs7/hispark-dorm-sensing">
+  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=lhs7&repo=hispark-dorm-sensing&hide_border=true&border_radius=16&bg_color=30,0d1117,2b1055&title_color=00E5FF&text_color=c9d1d9&icon_color=FF2E97" alt="hispark-dorm-sensing" />
+</a>
+<a href="https://github.com/lhs7/LecturePal_android">
+  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=lhs7&repo=LecturePal_android&hide_border=true&border_radius=16&bg_color=30,0d1117,2b1055&title_color=FF2E97&text_color=c9d1d9&icon_color=00E5FF" alt="LecturePal_android" />
+</a>
+
+</div>
+
+<table>
+<tr>
+<th align="left">项目 Project</th>
+<th align="left">说明 Description</th>
+<th align="left">技术 Stack</th>
+</tr>
+<tr>
+<td><a href="https://github.com/lhs7/hispark-dorm-sensing"><b>hispark-dorm-sensing</b></a></td>
+<td>鸿蒙星闪宿舍环境感知系统，设备端实时采集与联动<br /><i>Dorm environment sensing on HarmonyOS / HiSpark with NearLink</i></td>
+<td>C · HarmonyOS · NearLink</td>
+</tr>
+<tr>
+<td><a href="https://github.com/lhs7/LecturePal_android"><b>LecturePal_android</b></a></td>
+<td>Android 课堂助手，Vibe Coding 快速迭代的产物<br /><i>An Android lecture assistant built through Vibe Coding</i></td>
+<td>Kotlin · Android</td>
+</tr>
+</table>
+
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:8B5CF6,50:00E5FF,100:FF2E97&height=4" alt="divider" width="100%" />
+</div>
+
+<!-- ───────────── LLM / Agent 能力 ───────────── -->
+## 🤖 LLM / Agent 能力 · LLM & Agent Skills
 
 <div align="center">
   <img src="https://img.shields.io/badge/Prompt%20Engineering-FF2E97?style=for-the-badge" alt="prompt" />
@@ -134,7 +164,7 @@
 ```
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:8B5CF6,50:00E5FF,100:FF2E97&height=4" alt="divider" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:00E676,50:00E5FF,100:8B5CF6&height=4" alt="divider" width="100%" />
 </div>
 
 <!-- ───────────── Vibe Coding ───────────── -->
@@ -171,42 +201,6 @@
 <td>🌸 <b>HarmonyOS</b></td>
 <td>ArkTS · DevEco Studio · HiSpark / NearLink</td>
 <td>AI 辅助 ArkTS 与 C 侧联调，快速验证星闪设备链路<br /><i>AI helps with ArkTS and C-side work to validate NearLink devices fast</i></td>
-</tr>
-</table>
-
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:00E676,50:00E5FF,100:8B5CF6&height=4" alt="divider" width="100%" />
-</div>
-
-<!-- ───────────── 精选项目 ───────────── -->
-## 🚀 精选项目 · Featured Projects
-
-<div align="center">
-
-<a href="https://github.com/lhs7/hispark-dorm-sensing">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=lhs7&repo=hispark-dorm-sensing&hide_border=true&border_radius=16&bg_color=30,0d1117,2b1055&title_color=00E5FF&text_color=c9d1d9&icon_color=FF2E97" alt="hispark-dorm-sensing" />
-</a>
-<a href="https://github.com/lhs7/LecturePal_android">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=lhs7&repo=LecturePal_android&hide_border=true&border_radius=16&bg_color=30,0d1117,2b1055&title_color=FF2E97&text_color=c9d1d9&icon_color=00E5FF" alt="LecturePal_android" />
-</a>
-
-</div>
-
-<table>
-<tr>
-<th align="left">项目 Project</th>
-<th align="left">说明 Description</th>
-<th align="left">技术 Stack</th>
-</tr>
-<tr>
-<td><a href="https://github.com/lhs7/hispark-dorm-sensing"><b>hispark-dorm-sensing</b></a></td>
-<td>鸿蒙星闪宿舍环境感知系统，设备端实时采集与联动<br /><i>Dorm environment sensing on HarmonyOS / HiSpark with NearLink</i></td>
-<td>C · HarmonyOS · NearLink</td>
-</tr>
-<tr>
-<td><a href="https://github.com/lhs7/LecturePal_android"><b>LecturePal_android</b></a></td>
-<td>Android 课堂助手，Vibe Coding 快速迭代的产物<br /><i>An Android lecture assistant built through Vibe Coding</i></td>
-<td>Kotlin · Android</td>
 </tr>
 </table>
 
